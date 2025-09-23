@@ -9,8 +9,7 @@ actionable intelligence.
 
 ## 🚚 XL ISUZU Sales Analysis Dashboard
 
-The **XL ISUZU Sales Analysis Dashboard** focuses on sales performance
-tracking for a vehicle distribution business. It provides management
+The **XL ISUZU Sales Analysis Dashboard** focuses on sales performance tracking for a vehicle distribution business. It provides management
 with an intuitive overview of market performance and operational
 efficiency.
 
@@ -28,16 +27,14 @@ guide business strategy.
 
 **Impact:**\
 This dashboard helps the sales and operations team identify
-opportunities, streamline performance, and make data-driven decisions to
-maximize profitability.
+opportunities, streamline performance, and make data-driven decisions to maximize profitability.
 
 ------------------------------------------------------------------------
 
 ## 🩺 Health Profile Dashboard
 
 The **Health Profile Dashboard** provides a comprehensive overview of
-health-related metrics, enabling stakeholders to monitor wellness trends
-and identify potential areas of concern.
+health-related metrics, enabling stakeholders to monitor wellness trends and identify potential areas of concern.
 
 **Key Features:**\
 - **Demographics:** Age, gender, and regional breakdown of individuals
