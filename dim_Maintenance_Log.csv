@@ -1,0 +1,5 @@
+Maint_ID,Date,Bus_ID,Status,Type,Component,Maintenance_Cost_KES,Alert_Details
+M_3001,2025-09-15,BSG_002,Completed,Unscheduled,Brakes,15000,Worn brake pads
+M_3002,2025-10-02,BSG_004,Completed,Scheduled,Tires,25000,Routine rotation
+M_3003,2025-10-03,BSG_005,Pending Alert,Predictive,Motor,0,Predicted bearing failure in 7 days
+M_3004,2025-10-03,BSG_002,Pending Alert,Predictive,Battery,0,Cell 4 voltage anomaly; 80% failure risk in 3 days

@@ -1,0 +1,6 @@
+Route_ID,Route_Name,Country,City,Avg_Distance_km,Avg_Elevation_Gain_m
+R_01,CBD - Kikuyu,Kenya,Nairobi,20.5,150
+R_02,CBD - Embakasi,Kenya,Nairobi,18.2,40
+R_03,CBD - Thika,Kenya,Nairobi,45.0,200
+R_04,Nyabugogo - Kimironko,Rwanda,Kigali,12.0,250
+R_05,Downtown - Remera,Rwanda,Kigali,10.5,220
